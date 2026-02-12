@@ -1,0 +1,114 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram name="Page-1" id="yspbMWQGyHUPqxbJ4owC">
+    <mxGraphModel dx="1050" dy="621" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-1" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.internet_3;fillColor=#D2D3D3;gradientColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="65" width="79.5" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-2" value="" style="image;html=1;image=img/lib/clip_art/networking/Router_Icon_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="260" y="70" width="80" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-3" value="" style="image;html=1;image=img/lib/clip_art/networking/Firewall_02_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="470" y="52" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-6" value="" style="image;html=1;image=img/lib/clip_art/networking/Switch_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="287.5" y="232.5" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-7" value="" style="sketch=0;points=[[0.015,0.015,0],[0.985,0.015,0],[0.985,0.985,0],[0.015,0.985,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=l3_switch;fillColor=#FAFAFA;strokeColor=#005073;" vertex="1" parent="1">
+          <mxGeometry x="62.5" y="240" width="65" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-8" value="" style="image;html=1;image=img/lib/clip_art/networking/Switch_128x128.png" vertex="1" parent="1">
+          <mxGeometry x="530" y="232.5" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-9" value="" style="image;html=1;image=img/lib/clip_art/computers/Server_128x128.png;rotation=-180;direction=west;" vertex="1" parent="1">
+          <mxGeometry x="55" y="400" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-10" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.pc;" vertex="1" parent="1">
+          <mxGeometry x="414" y="405" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-11" value="" style="strokeColor=#dddddd;shadow=1;strokeWidth=1;rounded=1;absoluteArcSize=1;arcSize=2;" vertex="1" parent="1">
+          <mxGeometry x="670" y="70" width="120" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-12" value="Squid Proxy" style="sketch=0;dashed=0;connectable=0;html=1;fillColor=#757575;strokeColor=none;shape=mxgraph.gcp2.squid_proxy;part=1;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;spacingLeft=5;fontSize=12;" vertex="1" parent="kJXDVGMRkfI36W0vtmmS-11">
+          <mxGeometry y="0.5" width="32" height="32" relative="1" as="geometry">
+            <mxPoint x="5" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-13" value="" style="sketch=0;verticalLabelPosition=bottom;sketch=0;aspect=fixed;html=1;verticalAlign=top;strokeColor=none;fillColor=#000000;align=center;outlineConnect=0;pointerEvents=1;shape=mxgraph.citrix2.wifi_router;" vertex="1" parent="1">
+          <mxGeometry x="730" y="380" width="79.84" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-14" value="" style="line;strokeWidth=2;direction=south;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;" vertex="1" parent="1">
+          <mxGeometry x="84.75" y="120" width="10" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-16" value="" style="line;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="130" y="100" width="130" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-17" value="" style="line;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="100" width="140" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-18" value="" style="line;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="90" width="130" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-19" value="" style="line;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="127.5" y="267.5" width="162.5" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-20" value="" style="line;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="267.5" width="170" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-21" value="" style="line;strokeWidth=2;direction=south;html=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="270" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-24" value="" style="line;strokeWidth=2;direction=south;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="305" width="10" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-25" value="" style="line;strokeWidth=2;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="435" width="210" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-26" value="&lt;b&gt;Internet&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="35" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-27" value="&lt;b&gt;Cisco 2911&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="260" y="40" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-28" value="&lt;b&gt;Firewall&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="475" y="20" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-29" value="&lt;b&gt;Proxy&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="710" y="35" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-30" value="&lt;b&gt;Switch coeur&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="105" y="309" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-31" value="&lt;b&gt;Switch RDC&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="282.5" y="325" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-32" value="&lt;b&gt;Switch Etage 1&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="630" y="247.5" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-33" value="&lt;b&gt;Server&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="62.5" y="480" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-34" value="&lt;b&gt;PC&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="440" y="498" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-35" value="&lt;b&gt;Portail Captif&lt;/b&gt;&lt;div&gt;&lt;b&gt;WI-FI&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#10739e;fillColor=#b1ddf0;" vertex="1" parent="1">
+          <mxGeometry x="719.92" y="475" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-36" value="&lt;b&gt;VLAN 10&lt;/b&gt;&lt;div&gt;&lt;b&gt;Admin&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;DHCP, DNS, supervision réseau&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#d6b656;fillColor=#fff2cc;gradientColor=#ffd966;" vertex="1" parent="1">
+          <mxGeometry x="141" y="171" width="199" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-37" value="&lt;b&gt;VLAN 20&lt;/b&gt;&lt;div&gt;&lt;b&gt;Technique&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;ACL, équipements techniques&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#82b366;fillColor=#d5e8d4;gradientColor=#97d077;" vertex="1" parent="1">
+          <mxGeometry x="483" y="171" width="190" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-38" value="&lt;b&gt;VLAN 30&lt;/b&gt;&lt;div&gt;&lt;b&gt;Visiteurs&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Wi-Fi invité + portail captif&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#36393d;fillColor=#ffcc99;" vertex="1" parent="1">
+          <mxGeometry x="162" y="425" width="168" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="kJXDVGMRkfI36W0vtmmS-39" value="&lt;b&gt;VLAN 40&lt;/b&gt;&lt;div&gt;&lt;b&gt;Corpowork&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Accès coworking sécurisé&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=#56517e;fillColor=#d0cee2;" vertex="1" parent="1">
+          <mxGeometry x="517" y="480" width="169" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
